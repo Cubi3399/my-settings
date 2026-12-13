@@ -1,0 +1,14 @@
+{
+  "name": "my-settings",
+  "owner": {
+    "name": "Cubi3399"
+  },
+  "description": "Cubi3399의 Claude Code 설정과 mod 모음",
+  "plugins": [
+    {
+      "name": "agent-board",
+      "source": "./mods/agent-board",
+      "description": "에이전트 작업 현황 대시보드 (Claude Code mod)"
+    }
+  ]
+}
