@@ -30,3 +30,17 @@ claude plugin install agent-board --marketplace Cubi3399/my-settings
 데스크톱 앱에서는 프롬프트 옆 + → Plugins → Add marketplace에 `Cubi3399/my-settings`를 넣고 Add plugin을 누릅니다.
 
 비공개 저장소이므로 이 저장소를 읽을 수 있고 github.com용 git 자격 증명(SSH 키, 또는 `gh auth login` 후 `gh auth setup-git`)이 있는 컴퓨터에서만 설치됩니다.
+
+### token-weather-alert — 컨텍스트 사용량 띠와 80% 경고
+
+Claude Code DevRel의 Token Weather 예제(Apache-2.0) 개선판입니다. 입력창 위에 컨텍스트 사용률·토큰 수·최근 턴 차트를 표시하고, 사용량이 80% 이상이면 경고 줄과 토스트를 띄웁니다. 메인 대화의 턴이 끝날 때마다 갱신됩니다.
+
+```
+/plugin install token-weather-alert --marketplace Cubi3399/my-settings
+```
+
+원본 `token-weather`가 켜져 있으면 띠가 두 줄 나오므로 원본을 끄세요.
+
+```bash
+claude plugin disable token-weather@claude-code-playground-mods --scope user
+```

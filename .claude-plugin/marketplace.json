@@ -9,6 +9,11 @@
       "name": "agent-board",
       "source": "./mods/agent-board",
       "description": "에이전트 작업 현황 대시보드 (Claude Code mod)"
+    },
+    {
+      "name": "token-weather-alert",
+      "source": "./mods/token-weather-alert",
+      "description": "컨텍스트 사용량 띠 + 80% 경고 (Token Weather 개선판, Apache-2.0)"
     }
   ]
 }

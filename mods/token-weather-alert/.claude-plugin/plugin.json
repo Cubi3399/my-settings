@@ -1,0 +1,6 @@
+{
+  "name": "token-weather-alert",
+  "version": "0.1.0",
+  "description": "Token Weather(Claude Code DevRel 예제, Apache-2.0) 개선판: 컨텍스트 사용량이 80% 이상이면 입력창 위에 경고 문구를 띄운다.",
+  "license": "Apache-2.0"
+}
